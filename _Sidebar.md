@@ -6,5 +6,6 @@
 [Initial Mockup](https://github.com/Sweater-Baron/safe-ride/wiki/Initial-Mockup)  
 Developer Logs   
     * [Charlie Quinn](https://github.com/Sweater-Baron/safe-ride/wiki/Charlie-Quinn-Developer-Log)   
-    * [Portia Seater](https://github.com/Sweater-Baron/safe-ride/wiki/Portia-Seater-Developer-Log)   
+    * [Portia Seater](https://github.com/Sweater-Baron/safe-ride/wiki/Portia-Seater-Developer-Log)    
+    * [Alex Brandenfels](https://github.com/Sweater-Baron/safe-ride/wiki/Alex-Brandenfels-Developer-Log)   
 [Team Source Force](https://github.com/Sweater-Baron/safe-ride/wiki/Team-Source-Force)   
